@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Criatura abstracta – p5.js</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="estilos.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+
+<body>
+  <div class="contenedor">
+
+    <header class="encabezado">
+      <h1>Criatura Lúcida — corregido</h1>
+      <p>Ejercicio de movimiento, colisiones, mutación y frameRate con p5.js.</p>
+
+      <!-- Controles -->
+      <div class="controles">
+        <label for="frSlider">FPS: <span id="frVal">60</span></label>
+        <input id="frSlider" type="range" min="10" max="120" value="60" />
+        <button id="mutarBtn">Forzar mutación (E)</button>
+        <span class="help">Pulsa <strong>P</strong> para pausar</span>
+      </div>
+    </header>
+
+    <main class="principal">
+      <div id="canvas" class="canvas"></div>
+    </main>
+
+    <footer class="pie">
+      <small>La criatura rebota en bordes, en la barra central y muta al entrar en el portal.</small>
+    </footer>
+
+  </div>
+
+  <script src="logo.js" defer></script>
+</body>
+</html>
